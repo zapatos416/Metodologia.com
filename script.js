@@ -102,6 +102,16 @@ const categoryThemes = {
         modalBg: "from-[#fffafb] via-[#feeff4] to-[#fef5ec]",
         headerBg: "bg-gradient-to-r from-pink-50/90 via-white/95 to-amber-50/90"
     },
+    "Análisis de Datos y Resultados": {
+        bar: "from-mvTeal via-mvIndigo to-mvRose",
+        badge: "bg-sky-100/90 text-sky-950 border border-sky-300/80",
+        iconBox: "from-mvIndigo to-mvTeal",
+        glow: "bg-mvMint",
+        cardBg: "bg-gradient-to-br from-[#f7fbff] via-[#ebf4fc] to-[#eef8f7] border border-sky-200/80",
+        cardOrb: "bg-sky-400/20",
+        modalBg: "from-[#f7fbff] via-[#edf5fd] to-[#eff9f8]",
+        headerBg: "bg-gradient-to-r from-sky-50/90 via-white/95 to-teal-50/90"
+    },
     "Sustento Documental y Síntesis": {
         bar: "from-mvNight via-mvTwilight to-mvMint",
         badge: "bg-indigo-100/90 text-indigo-950 border border-indigo-300/80",
@@ -885,6 +895,230 @@ const sectionsData = [
     },
     {
         id: 25,
+        category: "Análisis de Datos y Resultados",
+        title: "2. Los Números que Sacamos (Conteo de 30 Publicaciones)",
+        icon: "fa-chart-pie",
+        preview: "Tabla cuantitativa de las 30 publicaciones revisadas: 70% de ayuda vecinal y 85.7% de apoyo con likes.",
+        content: `
+            <div class="space-y-4">
+                <div class="bg-gradient-to-r from-sky-50 via-white to-teal-50 p-4 rounded-2xl border border-sky-200/70 flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-mvIndigo text-white flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-chart-column text-sm"></i>
+                    </div>
+                    <p class="text-sm text-mvNight font-medium">
+                        Aquí está la tabla con lo que contamos de las <strong>30 publicaciones</strong> revisadas en grupos vecinales de Facebook:
+                    </p>
+                </div>
+
+                <div class="overflow-x-auto rounded-2xl border border-sky-200/80 shadow-md bg-white">
+                    <table class="w-full mv-table border-collapse">
+                        <thead>
+                            <tr>
+                                <th>Lo que checamos</th>
+                                <th>Lo que vimos</th>
+                                <th>Cuántas</th>
+                                <th>Porcentaje</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong class="text-mvNight">Publicaciones que piden o dan ayuda</strong></td>
+                                <td>Sí eran de ayuda entre vecinos</td>
+                                <td><span class="px-2.5 py-0.5 rounded-lg bg-indigo-100 text-indigo-950 font-bold text-xs">21 de 30</span></td>
+                                <td><span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 font-bold text-xs">70%</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong class="text-mvNight">Publicaciones de otras cosas</strong></td>
+                                <td>Eran ventas, avisos normales o chismes</td>
+                                <td><span class="px-2.5 py-0.5 rounded-lg bg-slate-100 text-slate-800 font-bold text-xs">9 de 30</span></td>
+                                <td><span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-800 font-bold text-xs">30%</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong class="text-mvNight">Publicaciones con likes</strong></td>
+                                <td>Sí se ve que tienen likes o reacciones</td>
+                                <td><span class="px-2.5 py-0.5 rounded-lg bg-sky-100 text-sky-950 font-bold text-xs">24 de 30</span></td>
+                                <td><span class="px-2.5 py-0.5 rounded-full bg-sky-100 text-sky-950 font-bold text-xs">80%</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong class="text-mvNight">Publicaciones sin likes</strong></td>
+                                <td>No se ve que tengan likes</td>
+                                <td><span class="px-2.5 py-0.5 rounded-lg bg-rose-100 text-rose-900 font-bold text-xs">6 de 30</span></td>
+                                <td><span class="px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-900 font-bold text-xs">20%</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong class="text-mvNight">Publicaciones de ayuda con likes</strong></td>
+                                <td>Piden ayuda y sí tienen likes</td>
+                                <td><span class="px-2.5 py-0.5 rounded-lg bg-teal-100 text-teal-950 font-bold text-xs">18 de 21</span></td>
+                                <td><span class="px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-950 font-bold text-xs">85.7%</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong class="text-mvNight">Publicaciones de ayuda con pruebas</strong></td>
+                                <td>Ponen foto, video, lugar o teléfono</td>
+                                <td><span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-950 font-bold text-xs">16 de 21</span></td>
+                                <td><span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-950 font-bold text-xs">76.2%</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="bg-gradient-to-r from-mvNight via-mvTwilight to-mvIndigo text-white p-5 rounded-2xl border-l-4 border-mvMint shadow-md">
+                    <p class="text-sm sm:text-base text-mvCream leading-relaxed">
+                        Como se ve en la tabla, de las 30 publicaciones que revisamos, <strong>21 eran de ayuda (70%)</strong> y <strong>24 tenían likes (80%)</strong>. Y de esas 21 que pedían o daban ayuda, <strong>18 tenían likes (85.7%)</strong>. Eso quiere decir que la gente del grupo sí le da like cuando ve que alguien necesita apoyo.
+                    </p>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 26,
+        category: "Análisis de Datos y Resultados",
+        title: "3. De Qué Tratan las Publicaciones de Ayuda",
+        icon: "fa-layer-group",
+        preview: "Clasificación en 4 categorías: emergencias urgentes, ayuda vecinal, publicaciones con pruebas y sin información.",
+        content: `
+            <div class="space-y-4">
+                <p class="text-mvNight font-medium">También leímos qué decían las publicaciones y los comentarios, y los juntamos en <strong>4 tipos</strong>:</p>
+
+                <div class="overflow-x-auto rounded-2xl border border-sky-200/80 shadow-md bg-white">
+                    <table class="w-full mv-table border-collapse">
+                        <thead>
+                            <tr>
+                                <th>Tipo de publicación</th>
+                                <th>De qué trata</th>
+                                <th>Qué pasa con los likes y la gente</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="px-2.5 py-1 rounded-lg bg-rose-100 text-rose-950 font-bold text-xs inline-block">1. Emergencias o cosas urgentes</span></td>
+                                <td>Avisos de salud, mascotas perdidas, personas extraviadas o problemas en la calle.</td>
+                                <td>Salió en <strong>8 publicaciones</strong> de ayuda. Casi todas tienen likes y comentarios de apoyo.</td>
+                            </tr>
+                            <tr>
+                                <td><span class="px-2.5 py-1 rounded-lg bg-teal-100 text-teal-950 font-bold text-xs inline-block">2. Ayuda entre vecinos</span></td>
+                                <td>Gente que regala o pide cosas, despensa, aventones o ayuda en la colonia.</td>
+                                <td>Salió en <strong>7 publicaciones</strong> de ayuda. Tienen likes y vecinos que dicen que sí ayudan.</td>
+                            </tr>
+                            <tr>
+                                <td><span class="px-2.5 py-1 rounded-lg bg-indigo-100 text-indigo-950 font-bold text-xs inline-block">3. Cuando ponen fotos, videos o datos</span></td>
+                                <td>Publicaciones donde suben foto, video, dirección o número para demostrar que es verdad.</td>
+                                <td>Salió en <strong>16 de 21 publicaciones</strong> de ayuda. Tienen más likes que las que no ponen nada.</td>
+                            </tr>
+                            <tr>
+                                <td><span class="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-950 font-bold text-xs inline-block">4. Cuando no ponen casi información</span></td>
+                                <td>Publicaciones muy cortas o sin fotos donde no se entiende bien qué pasa.</td>
+                                <td>Salió en <strong>5 de 21 publicaciones</strong> de ayuda. Tienen pocos likes porque la gente desconfía.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="bg-gradient-to-r from-sky-50 via-white to-emerald-50 p-5 rounded-2xl border-l-4 border-mvTeal shadow-sm">
+                    <p class="text-gray-800 leading-relaxed">
+                        Lo que notamos es que <strong>cuando alguien explica bien su problema y pone una foto, video o dirección</strong>, los vecinos le dan más likes y comentan más rápido. Cuando no ponen datos, casi nadie les hace caso.
+                    </p>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 27,
+        category: "Análisis de Datos y Resultados",
+        title: "4. Qué Dicen los Autores que Investigamos (Contrastación)",
+        icon: "fa-scale-balanced",
+        preview: "Relación entre los datos obtenidos en Facebook y las teorías de Castells, Putnam, Coleman y Fuchs.",
+        content: `
+            <div class="space-y-4">
+                <p class="text-mvNight font-medium">Lo que vimos en Facebook se parece a lo que dicen los autores que pusimos en nuestro trabajo:</p>
+
+                <div class="space-y-3">
+                    <div class="bg-gradient-to-r from-purple-50/90 to-white p-5 rounded-2xl border border-purple-200/80 shadow-sm flex items-start gap-3.5">
+                        <span class="w-9 h-9 rounded-xl bg-mvTwilight text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">MC</span>
+                        <div>
+                            <strong class="text-mvNight block mb-1">Manuel Castells (2009)</strong>
+                            <p class="text-sm text-gray-700 leading-relaxed">Dice que ahora cualquier persona puede avisar cosas y pedir ayuda por internet sin salir en la tele o en el periódico. En el grupo vimos que el <strong>70%</strong> de las publicaciones eran de ayuda.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-r from-teal-50/90 to-white p-5 rounded-2xl border border-teal-200/80 shadow-sm flex items-start gap-3.5">
+                        <span class="w-9 h-9 rounded-xl bg-mvTeal text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">P&C</span>
+                        <div>
+                            <strong class="text-mvNight block mb-1">Robert Putnam (2000) y James Coleman (1988)</strong>
+                            <p class="text-sm text-gray-700 leading-relaxed">Explican que la confianza hace que los vecinos se ayuden entre ellos. Cuando las publicaciones ponen fotos o datos claros (<strong>76.2%</strong>), reciben más likes (<strong>85.7%</strong>).</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-r from-rose-50/90 to-white p-5 rounded-2xl border border-rose-200/80 shadow-sm flex items-start gap-3.5">
+                        <span class="w-9 h-9 rounded-xl bg-mvRose text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">CF</span>
+                        <div>
+                            <strong class="text-mvNight block mb-1">Christian Fuchs (2017)</strong>
+                            <p class="text-sm text-gray-700 leading-relaxed">Dice que en Facebook importan mucho los likes y comentarios para que una publicación se vea más. Aquí el <strong>80%</strong> de las publicaciones tenían likes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-mvNight via-[#2b1f52] to-mvIndigo text-mvCream p-6 rounded-2xl shadow-lg border-l-4 border-mvMint">
+                    <span class="inline-flex items-center gap-2 text-xs font-display uppercase tracking-widest text-mvMint font-bold mb-2">
+                        <i class="fa-solid fa-circle-check"></i> Comprobación Inicial
+                    </span>
+                    <p class="text-white text-sm sm:text-base leading-relaxed">
+                        <strong>¿Se cumplió lo que pensábamos al principio?</strong> Sí, porque vimos que las publicaciones de ayuda en Facebook casi siempre tienen likes y funcionan mejor cuando ponen pruebas claras para que la gente crea.
+                    </p>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 28,
+        category: "Análisis de Datos y Resultados",
+        title: "5. Conclusión y Links que Usamos",
+        icon: "fa-link",
+        preview: "Síntesis final del estudio en Mérida, Yucatán, enlaces de Facebook analizados y fuentes bibliográficas.",
+        content: `
+            <div class="space-y-5">
+                <div class="bg-gradient-to-r from-emerald-50 via-white to-sky-50 p-5 rounded-2xl border-l-4 border-emerald-500 shadow-sm">
+                    <span class="text-xs font-display uppercase tracking-widest text-emerald-800 font-bold block mb-1.5">Conclusión del Análisis</span>
+                    <p class="text-gray-800 leading-relaxed">
+                        En conclusión, los grupos vecinales de Facebook sí sirven para que la gente de <strong>Mérida</strong> se ayude cuando pasa algo, y los likes demuestran que los vecinos están pendientes, pero es importante poner datos claros para que no parezca mentira.
+                    </p>
+                </div>
+
+                <div class="bg-white/95 p-5 rounded-2xl border border-sky-200/80 shadow-sm space-y-2.5">
+                    <h4 class="text-xs font-display uppercase tracking-widest text-mvTwilight font-bold mb-3 flex items-center gap-2">
+                        <i class="fa-brands fa-facebook text-blue-600 text-base"></i> Enlaces de Facebook Analizados
+                    </h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
+                        <a href="https://www.facebook.com/share/g/1CEDqBoj6w/" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-sky-50/80 hover:bg-sky-100 border border-sky-200 text-mvNight font-medium flex items-center justify-between transition">
+                            <span>Grupo de Facebook 1</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-mvTeal"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/g/1CWUPqbXjX/" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-sky-50/80 hover:bg-sky-100 border border-sky-200 text-mvNight font-medium flex items-center justify-between transition">
+                            <span>Grupo de Facebook 2</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-mvTeal"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/p/1Lf1mygMSb/" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-indigo-50/80 hover:bg-indigo-100 border border-indigo-200 text-mvNight font-medium flex items-center justify-between transition">
+                            <span>Publicación de Facebook</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-mvIndigo"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/v/1PE1C3QYKC/" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-rose-50/80 hover:bg-rose-100 border border-rose-200 text-mvNight font-medium flex items-center justify-between transition">
+                            <span>Video de Facebook</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-mvRose"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white/95 p-5 rounded-2xl border border-purple-100 shadow-sm space-y-2.5 text-sm">
+                    <h4 class="text-xs font-display uppercase tracking-widest text-mvTwilight font-bold mb-2">Referencias Consultadas</h4>
+                    <div class="p-3 rounded-xl bg-purple-50/70 border-l-4 border-mvTwilight">Castells, M. (2009). <em>Comunicación y poder</em>. Alianza Editorial.</div>
+                    <div class="p-3 rounded-xl bg-rose-50/70 border-l-4 border-mvRose">Coleman, J. S. (1988). Social capital in the creation of human capital. <em>American Journal of Sociology</em>.</div>
+                    <div class="p-3 rounded-xl bg-teal-50/70 border-l-4 border-mvTeal">Fuchs, C. (2017). <em>Social media: A critical introduction</em>. SAGE Publications.</div>
+                    <div class="p-3 rounded-xl bg-indigo-50/70 border-l-4 border-mvNight">Putnam, R. D. (2000). <em>Bowling alone: The collapse and revival of American community</em>. Simon & Schuster.</div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 29,
         category: "Sustento Documental y Síntesis",
         title: "Referencias Bibliográficas Académicas",
         icon: "fa-bookmark",
@@ -907,7 +1141,7 @@ const sectionsData = [
         `
     },
     {
-        id: 26,
+        id: 30,
         category: "Sustento Documental y Síntesis",
         title: "Matriz de Resultados y Discusión",
         icon: "fa-table-cells",
@@ -975,7 +1209,7 @@ const sectionsData = [
         `
     },
     {
-        id: 27,
+        id: 31,
         category: "Instrumento de Recolección",
         title: "Encuesta / Formulario de Investigación",
         icon: "fa-clipboard-question",
@@ -1175,6 +1409,13 @@ function openModal(index) {
 function navigateModal(direction) {
     const newIndex = currentModalIndex + direction;
     if (newIndex >= 0 && newIndex < sectionsData.length) {
+        if (sectionsData[newIndex].externalUrl) {
+            const nextStep = newIndex + direction;
+            if (nextStep >= 0 && nextStep < sectionsData.length) {
+                openModal(nextStep);
+            }
+            return;
+        }
         openModal(newIndex);
     }
 }
